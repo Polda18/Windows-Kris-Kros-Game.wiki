@@ -10,3 +10,5 @@
   * 3.1: [GIMP (image formats)](3.-Tools-for-aid#31-gimp-image-formats)
   * 3.2: [`mapgen` (PCX converter)](3.-Tools-for-aid#32-mapgen-pcx-converter)
   * 3.3: [`mapedit` (Map GUI editor)](3.-Tools-for-aid#33-mapedit-map-gui-editor)
+
+Return to [home](Home)
