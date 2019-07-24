@@ -1,0 +1,2 @@
+# Useful links
+**[[** [CZghost Gaming Websites](http://czghost.4fan.cz/) | [GitHub Portfolio Page](https://polda18.github.io/) | [This project website](https://polda18.github.io/Windows-Kris-Kros-Game/) **]]**
