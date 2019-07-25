@@ -6,4 +6,4 @@ Kris-Kros game contains 200 game tables, each one with its own anecdote. All tab
 ## Development of own maps
 Kris-Kros game will be very versatile in terms of extensibility. Because of that I'll release a set of development kit tools I am developing beforehand, to help myself develop the game itself. Game is currently developed in only two languages - Czech and English. Next languages are not currently planned. However you can suggest me few to add. Next versions will definitely support more languages, especially worldwide ones, like German, French or Russian. They are not planned however, not until the first version is released.
 
-If you are interested in creating your own game maps, continue to table of contents _(yet to be created)_. 
+If you are interested in creating your own game maps, continue to table of contents on the right side.
