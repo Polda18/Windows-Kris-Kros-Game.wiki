@@ -16,4 +16,4 @@
 * [Archive](Archive)
 
 ***
-« Return to [home](Home)
+« **Return to [home](Home)**
